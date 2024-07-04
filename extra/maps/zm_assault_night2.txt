@@ -1,0 +1,32 @@
+==ASSAULT NIGHT 2/*FINAL*/== 
+By STOJKE aka TickTack
+
+
+This is a modified cs_assault made for IgroNET.ru zombie server.
+IgroNET ZM - 82.193.149.52:27023
+
+Here are the rules:
+
+1. Counter-terrorist aka Humans - Run as fast as you can, because zombies are coming to eat your brain!
+Use camps and sicrets all around the map, find sicret armor pieces and if you can kill some zombies.
+
+2. Terrorists aka Zombies - Eat the humans. But be aware they have guns, they have camps and they have will to survive! So dont think it will be an easy one.
+
+
+Thanks to:
+1. Stojke - for making the map =D
+2. _Wrath_ - for teaching me hammer editor basics and map balancing.
+3. Snak[e] - for helping with triggers
+4. Lambda Inc. - for making all the sicrets a reality with his great knowelage of hammer editor.
+
+Special thanks to:
+1. IgroNET players for testing and enjoying the map! (I love you guys ^_^)
+2. FPSBanana forum - for cool tips.
+
+Sorry for all that didnt find their name in the map, i forgot to add them ^^;.
+Dont block, dont be rude, dont use hax and dont kill too much let other's get some :D (This means you ZeRo! XD)
+
+Have fun =D
+
+
+Have fun and visit IgroNET.ru.

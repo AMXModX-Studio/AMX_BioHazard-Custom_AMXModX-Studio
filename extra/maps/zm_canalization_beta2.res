@@ -1,0 +1,13 @@
+gfx/env/grnplsntup.tga
+gfx/env/grnplsntdn.tga
+gfx/env/grnplsntlf.tga
+gfx/env/grnplsntrt.tga
+gfx/env/grnplsntft.tga
+gfx/env/grnplsntbk.tga
+sound/canal2eba/canalriverf.wav
+sound/canal2eba/canalcavewind.wav
+sound/canal2eba/canalriver.wav
+models/can.mdl
+sound/canal2eba/fire.wav
+sound/canal2eba/canalairborne.wav
+sprites/canal2eba/flame.spr

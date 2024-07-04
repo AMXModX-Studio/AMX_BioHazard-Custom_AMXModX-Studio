@@ -1,0 +1,22 @@
+Map: zm_train
+Author: Hiubert
+Server: neonDragon (http://neondragon.forumotion.co.uk/)
+Max players: #32
+Remake of original de_train
+
+Other map's of Hiubert:
+zm_arabics
+zm_13egipt
+zm_dustfire
+zm_treachery
+zm_bloodwood
+zm_lethargy
+zm_arabics_reborn
+zm_rats2009
+ze_escape_prison
+ze_parkour_escape
+ze_egypt
+ze_box
+Deathrun_spacebase
+
+Enjoy!
