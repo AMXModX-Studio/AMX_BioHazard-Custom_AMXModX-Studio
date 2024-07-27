@@ -3,8 +3,8 @@
 ![](https://img.shields.io/badge/ReAPI-green)
 ![](https://img.shields.io/badge/Mode-Bio-orange)
 ![Logo](https://sun9-5.userapi.com/impf/La_mReF-841oH0rOhQzmOlPV0Yf-TVy6b34RbA/UPLS7VJqX-I.jpg?size=1920x768&quality=95&crop=0,0,1920,767&sign=ba2e47bab5ec069fb0f883bebeee90cd&type=cover_group)
-+ **Developer**: @NightMira
-+ **Cost**: 2000
++ **Developer**: @NightMira @ImmortalAmxx
++ **Cost**: 1000
 + **Name**: BioHazard
 + **Client**: [Максим Герасимов](https://vk.com/id599418932)
 
@@ -21,20 +21,6 @@
 > 9. Удалить меню зомби класс и сделать автоматически класс для донатеров вип, админ, ст админ, гл админ зомби вип а для игроков красного зомби стандарт.
 > 10. Перенести кабинет настройки игрока на 1 страницу (так логичней смотрится) и заткнуть для себя игрока если возможно это замена магазам и класс меню.
 > 11. Починить Кабинет, настройка игрока, перестал работать (может там ошибся прошлый скриптер).
-
-## ***Check List***
-+ [ ] Give Fire Grenade
-+ [ ] Change Frost Grenade
-+ [ ] Delete all Menu
-+ [ ] Change Admin moodel
-+ [ ] Fix rtv
-+ [ ] Add armor limit
-+ [ ] Change smoke to flash
-+ [ ] Give donate player Fire, Frost and Flash Grenades
-+ [ ] Fix Prefix
-+ [ ] Auto zombie models
-+ [ ] Change menu
-+ [ ] Fix Cabinet
 
 ## **ChangeLog**
 + **0.1 - Git Init**
